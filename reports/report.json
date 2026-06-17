@@ -1,0 +1,54 @@
+[
+    {
+        "url": "https://the-internet.herokuapp.com/login?token=12345",
+        "forms": 1,
+        "form_details": [
+            {
+                "action": "/authenticate",
+                "method": "POST",
+                "inputs": [
+                    {
+                        "name": "username",
+                        "type": "text"
+                    },
+                    {
+                        "name": "password",
+                        "type": "password"
+                    }
+                ]
+            }
+        ],
+        "login_detected": true,
+        "password_detected": true,
+        "csrf_found": false,
+        "parameters": [
+            "token"
+        ],
+        "sensitive_parameters": [
+            "token"
+        ],
+        "missing_headers": [
+            "Content-Security-Policy",
+            "Strict-Transport-Security"
+        ],
+        "cookies": [
+            {
+                "name": "rack.session",
+                "secure": false,
+                "weak_cookie": true
+            }
+        ],
+        "internal_links": 0,
+        "external_links": 2,
+        "risk": "High",
+        "findings": [
+            "[HIGH] Missing Content Security Policy",
+            "[HIGH] Missing Strict Transport Security",
+            "[INFO] Login Form Detected",
+            "[INFO] Password Field Detected",
+            "[MEDIUM] Possible Missing CSRF Protection",
+            "[MEDIUM] Sensitive Parameter: token",
+            "[LOW] Cookie 'rack.session' Missing Secure Flag"
+        ]
+    }
+]
